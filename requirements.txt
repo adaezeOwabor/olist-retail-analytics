@@ -1,0 +1,7 @@
+pandas
+sqlalchemy
+pyodbc
+scikit-learn
+streamlit
+plotly
+pyarrow

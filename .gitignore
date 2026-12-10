@@ -1,0 +1,9 @@
+# Ignore large raw Kaggle CSV files (keep processed snapshots for Streamlit deployment)
+data/*.csv
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env

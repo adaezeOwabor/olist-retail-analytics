@@ -208,7 +208,7 @@ streamlit run app.py
 
 <div align="center">
 
-**👤 Your Name** · [LinkedIn](https://linkedin.com/in/adaeze_owabor01) · [Portfolio](https://adaezeowabor.online/) · [Email](mailto:adaezeowabor01@gmail.com)
+**ADAEZE OWABOR** · [LinkedIn](https://linkedin.com/in/adaeze_owabor01) · [Portfolio](https://adaezeowabor.online/) · [Email](mailto:adaezeowabor01@gmail.com)
 
 *Open to Data Analyst / Analytics Engineer / Data Scientist roles.*
 
